@@ -66,3 +66,4 @@ You can draw freeform LFO shapes by dragging points in the LFO editor, then morp
 Tantra 2 is a plugin by Dmitry Sches. Windows is a trademark of Microsoft Corporation. All other product names and trademarks belong to their respective owners.
 
 <!-- m:d9bd4ae53e -->
+
